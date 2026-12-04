@@ -1,9 +1,6 @@
-﻿Console.Write("Введите a: ");
-int a = Convert.ToInt32(Console.ReadLine());
+﻿Console.Write("Температура в градусах Цельсия: ");
+double celsius = Convert.ToDouble(Console.ReadLine());
 
-Console.Write("Введите b: ");
-int b = Convert.ToInt32(Console.ReadLine());
+double fahrenheit = celsius * 9 / 5 + 32;
 
-double result = 3 * Math.Pow(a + b, 3) + 275 * Math.Pow(b, 2) - 127 * a - 41;
-
-Console.WriteLine($"Значение функции: {result}");
+Console.WriteLine($"Температура: {fahrenheit}°F");
