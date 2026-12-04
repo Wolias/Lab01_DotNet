@@ -1,16 +1,9 @@
-﻿Console.Write("Монитор: ");
-int monitor = Convert.ToInt32(Console.ReadLine());
+﻿Console.Write("Введите a: ");
+int a = Convert.ToInt32(Console.ReadLine());
 
-Console.Write("Системный блок: ");
-int systemUnit = Convert.ToInt32(Console.ReadLine());
+Console.Write("Введите b: ");
+int b = Convert.ToInt32(Console.ReadLine());
 
-Console.Write("Клавиатура: ");
-int keyboard = Convert.ToInt32(Console.ReadLine());
+double result = 3 * Math.Pow(a + b, 3) + 275 * Math.Pow(b, 2) - 127 * a - 41;
 
-Console.Write("Мышь: ");
-int mouse = Convert.ToInt32(Console.ReadLine());
-
-int onePc = monitor + systemUnit + keyboard + mouse;
-int threePcs = onePc * 3;
-
-Console.WriteLine($"Стоимость трёх компьютеров: {threePcs}");
+Console.WriteLine($"Значение функции: {result}");
